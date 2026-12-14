@@ -1,8 +1,8 @@
 # ÆRGO+ techniques catalogue
 
-Every technique the skill uses, grouped by topic, with the reference file that holds the detail. The topics follow a full product-development course: from "what should we make?" through to "how do we mould it and protect it?".
+Every technique available in the toolkit, grouped by topic, with the reference file that holds the detail. **You don't use them all.** Each task picks the few lenses that serve its goal, as shown in the chart below.
 
-<img src="docs/images/workflow.png" alt="ÆRGO+ workflow" width="900" />
+<img src="docs/images/lens-selector.png" alt="ÆRGO+ lens selector" width="760" />
 
 ---
 

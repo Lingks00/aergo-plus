@@ -23,28 +23,38 @@ def save(fig, name):
     plt.close(fig)
 
 
-# 1. Workflow ---------------------------------------------------------------
-stages = [("0 · Inputs", "frame"), ("1 · Opportunity\n& needs → specs", "frame"), ("2 · Part-count\naudit (DFA)", "eng"),
-          ("3 · Manufacture\n(DFM)", "eng"), ("4 · Form &\naesthetics", "form"), ("5 · Emotion\nV · B · R", "form"),
-          ("6 · Ergonomics", "human"), ("7 · Biomimicry", "nature"), ("8 · Plus:\nenvironment", "plus"),
-          ("9 · Concepts &\nselection", "decide"), ("10 · Scorecard &\nredesign brief", "out")]
-fig, ax = plt.subplots(figsize=(13, 3.6))
-ax.set_xlim(0, 13); ax.set_ylim(0, 3.6); ax.axis("off")
-w, h = 2.15, 0.95
-pos = [(0.2 + i * 2.5, 2.3) for i in range(5)] + [(0.2 + (5 - i) * 2.5 + 0.0, 0.55) for i in range(5)][::-1]
-pos = [(0.2 + i * 2.5, 2.3) for i in range(5)] + [(0.2 + i * 2.5, 0.55) for i in range(4, -1, -1)] + [(12.7 - w, 0.55)]
-pos = [(0.25 + i * 2.55, 2.35) for i in range(5)] + [(0.25 + i * 2.55, 0.6) for i in (4, 3, 2, 1, 0)] + [(0, 0)]
-for (txt, k), (x, y) in zip(stages[:10], pos[:10]):
-    box(ax, x, y, w, h, txt, C[k])
-for i in range(4):
-    ax.annotate("", xy=(pos[i + 1][0] - 0.02, pos[i][1] + h / 2), xytext=(pos[i][0] + w + 0.02, pos[i][1] + h / 2), arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1.6))
-ax.annotate("", xy=(pos[5][0] + w / 2, pos[5][1] + h + 0.02), xytext=(pos[4][0] + w / 2, pos[4][1] - 0.02), arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1.6))
-for i in range(5, 9):
-    ax.annotate("", xy=(pos[i + 1][0] + w + 0.02, pos[i][1] + h / 2), xytext=(pos[i][0] - 0.02, pos[i][1] + h / 2), arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1.6))
-box(ax, 0.25, -0.95, 12.5 - 0.25, 0.75, stages[10][0].replace("\n", " ") + "  ·  ranked changes  ·  next prototype  ·  IP note", C["out"], fs=11)
-ax.annotate("", xy=(0.25 + w / 2, -0.18), xytext=(pos[9][0] + w / 2, pos[9][1] - 0.02), arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1.6))
-ax.set_ylim(-1.05, 3.5)
-save(fig, "workflow.png")
+# 1. Lens selector ---------------------------------------------------------
+lenses = ["Form & aesthetics", "Emotion", "Ergonomics", "Parts & assembly", "Manufacturing",
+          "Needs & specs", "Concepts", "Prototyping", "Biomimicry", "Environment", "IP"]
+lcol = [C["form"], C["form"], C["human"], C["eng"], C["eng"], C["frame"], C["decide"], C["decide"], C["nature"], C["plus"], C["out"]]
+goals = [("Make it look better / premium", {0: 2, 1: 2, 2: 1}),
+         ("Make it easier to use", {2: 2, 1: 2, 0: 1}),
+         ("Fewer parts, easier assembly", {3: 2, 4: 1}),
+         ("Make it manufacturable / cheaper", {4: 2, 3: 2}),
+         ("Start a new product", {5: 2, 6: 2, 0: 1, 7: 1}),
+         ("Choose between options", {6: 2, 5: 1}),
+         ("Plan the next build or test", {7: 2, 6: 1}),
+         ("Lighter / stronger structure", {8: 2, 4: 1, 3: 1}),
+         ("Make it more sustainable", {9: 2, 3: 1, 4: 1}),
+         ("Share, publish or launch", {10: 2})]
+fig, ax = plt.subplots(figsize=(13, 8.2))
+nL, nG = len(lenses), len(goals)
+ax.set_xlim(-6.0, nL + 0.1); ax.set_ylim(-0.7, nG + 3.6); ax.axis("off")
+for j, (lab, col) in enumerate(zip(lenses, lcol)):
+    ax.add_patch(FancyBboxPatch((j + 0.08, nG + 0.15), 0.84, 3.3, boxstyle="round,pad=0,rounding_size=0.12", fc=col, ec="none"))
+    ax.text(j + 0.5, nG + 1.8, lab, ha="center", va="center", color="white", fontsize=10, fontweight="bold", rotation=90)
+for i, (g, picks) in enumerate(goals):
+    y = nG - 1 - i + 0.5
+    ax.add_patch(FancyBboxPatch((-5.9, y - 0.42), nL + 5.95, 0.84, boxstyle="round,pad=0,rounding_size=0.1", fc="#f8fafc" if i % 2 else "white", ec="none", zorder=0))
+    ax.text(-5.8, y, g, ha="left", va="center", fontsize=11, color=INK)
+    for j in range(nL):
+        lvl = picks.get(j, 0)
+        if lvl == 2: ax.add_patch(plt.Circle((j + 0.5, y), 0.27, color=lcol[j]))
+        elif lvl == 1: ax.add_patch(plt.Circle((j + 0.5, y), 0.22, fc="white", ec=lcol[j], lw=2.2))
+        else: ax.add_patch(plt.Circle((j + 0.5, y), 0.05, color="#e5e7eb"))
+ax.text(-5.8, -0.4, "●  core lens      ○  often add      Pick 2–4 lenses per task. Biomimicry, environment and IP are optional.", fontsize=10, color=MUTED, va="center")
+ax.set_aspect("equal")
+save(fig, "lens-selector.png")
 
 # 2. Form transitions --------------------------------------------------------
 fig, axes = plt.subplots(1, 5, figsize=(13, 2.9))

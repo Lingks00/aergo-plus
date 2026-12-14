@@ -2,6 +2,8 @@
 
 The subject is the 3D-printed mobile robot arm from my undergraduate design project: an Arduino Uno, five SG90 micro-servos, 4 DOF and about 30 cm of reach ([original repo](https://github.com/Lingks00/robot-arm-mobile-manipulator)). This folder shows the skill's output and a **parametric CadQuery redesign of the arm links**.
 
+> **Lenses selected:** this is a full redesign of a part that gets printed and assembled, so almost every lens applies: needs and specs, parts and assembly, manufacturing, form, emotion, ergonomics, prototyping, plus biomimicry for the structure and environment for material choice. A narrower request, such as *"make the gripper look nicer"*, would use only form and emotion.
+
 <img src="renders/assembly_hero.png" alt="Two ÆRGO+ links assembled at the elbow" width="820" />
 <br/><sub>Upper-arm link (110 mm) and forearm link (95 mm), from one parametric part family, joined at the elbow. The servos are shown in grey.</sub>
 

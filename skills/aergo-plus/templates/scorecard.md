@@ -1,6 +1,6 @@
 # ÆRGO+ scorecard
 
-Score each pillar from 1 to 5 (1 = poor, 3 = acceptable, 5 = exemplary). Give one line of evidence per score, citing a part, dimension or feature.
+Score **only the lenses you used** for this task, from 1 to 5 (1 = poor, 3 = acceptable, 5 = exemplary), and delete the other rows. Give one line of evidence per score, citing a part, dimension or feature.
 
 | Pillar | Weight | Current | Evidence | Proposed | Evidence |
 |---|---:|:-:|---|:-:|---|
@@ -14,7 +14,7 @@ Score each pillar from 1 to 5 (1 = poor, 3 = acceptable, 5 = exemplary). Give on
 | **Plus / DFE**: materials, disassembly, life | 5 % | | | | |
 | **Weighted total (out of 5)** | 100 % | | | | |
 
-Adjust the weights to the product (for example, raise Ergonomics for hand tools and DFE for consumables), and state any changes.
+Re-weight the remaining rows to sum to 100 % (for example, raise Ergonomics for hand tools), and state the weights you used.
 
 ## Hard numbers
 | Metric | Current | Proposed |

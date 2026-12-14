@@ -4,13 +4,13 @@
 
 **Aesthetic · Ergonomic · Engineering design — plus.**
 
-A Claude skill that reviews and redesigns physical products the way a product-design team would: function and specifications, **design for manufacture and assembly (DFM/DFA)**, **aesthetics**, **emotional design** (visceral, behavioural, reflective), **ergonomics**, **biomimicry** and **design for environment**. It ends with a scorecard and a redesign brief.
+A Claude skill for product design. It's a **toolkit of design lenses**, not a fixed process: aesthetics, emotion, ergonomics, **part count and assembly (DFA)**, **manufacturing (DFM)**, needs and specs, concept selection, prototyping, and the optional biomimicry, environment and IP lenses. For each task it **picks the 2–4 lenses that matter** and applies only those.
 
 <img src="https://img.shields.io/badge/Claude-Skill-D97757?style=flat" /> <img src="https://img.shields.io/badge/DFM%20%2F%20DFA-2563EB?style=flat" /> <img src="https://img.shields.io/badge/Industrial_Design-7C3AED?style=flat" /> <img src="https://img.shields.io/badge/Biomimicry-059669?style=flat" /> <img src="https://img.shields.io/badge/CadQuery-374151?style=flat" /> <img src="https://img.shields.io/badge/License-MIT-green?style=flat" />
 
 *by **Lau Ling Kei***
 
-<img src="docs/images/workflow.png" alt="ÆRGO+ workflow" width="900" />
+<img src="docs/images/lens-selector.png" alt="ÆRGO+ lens selector" width="820" />
 
 </div>
 
@@ -18,21 +18,27 @@ A Claude skill that reviews and redesigns physical products the way a product-de
 
 ## What it does
 
-Give ÆRGO+ a product: a description, photos, a BOM, a render or a CAD model. It works through ten stages, drawing on **15 topics** of product development of product development. See the full **[techniques catalogue →](TECHNIQUES.md)**.
+Give ÆRGO+ a product and a goal: a description, photos, a BOM, a render or a CAD model, plus what you want, such as *"make it look premium"*, *"fewer screws"* or *"which concept should I build?"*. It:
 
-| # | Stage | Output |
-|---|---|---|
-| 0 | Gather inputs | Mission, users, volumes, constraints |
-| 1 | Opportunity, needs → specs | Horizons and Real–Win–Worth-it, need statements, needs–metrics matrix, ideal and marginal targets, decomposition |
-| 2 | **Part-count audit (DFA)** | Keep / merge / delete for every part, using the three minimum-part questions |
-| 3 | **Manufacturability (DFM)** | Process for the volume, cost drivers, steps to remove |
-| 4 | **Form and aesthetics** | A 3–5 rule visual language built from the elements and principles of design |
-| 5 | **Emotion** | One improvement each at the visceral, behavioural and reflective levels |
-| 6 | **Ergonomics** | Safety, comfort, ease of use, performance, aesthetics |
-| 7 | **Biomimicry** | Challenge → organism → strategy → design (a function, not a look) |
-| 8 | **Plus: environment** | Materials, disassembly, life extension |
-| 9 | **Concepts and selection** | Classification tree, combination table, Pugh screening, weighted scoring, concept test and forecast |
-| 10 | **Deliver** | ÆRGO+ scorecard (before and after), ranked changes, redesign brief, next prototype, IP note |
+1. **reads the brief**: the goal, the users, the stage (idea, concept, CAD, prototype or production), and whether anything will actually be manufactured at volume;
+2. **selects the lenses** that serve that goal (see the chart above). You're not always designing for manufacture, and biomimicry, environment and IP are optional;
+3. **applies them** and delivers what you asked for: a critique, a redesign brief, a concept matrix or a CAD change. It says which lenses it used and which it left out.
+
+| Lens | Key techniques |
+|---|---|
+| **Form & aesthetics** | Product character, form transitions, proportion systems, elements and principles of design, visual-language rules |
+| **Emotion** | Design hierarchy of needs; Norman's visceral, behavioural and reflective levels; personalisation |
+| **Ergonomics** | Safety, comfort, ease of use, performance, aesthetics; error-proofing |
+| **Parts & assembly (DFA)** | Minimum-part test, ideal assembly, spring features, assembly guides, DFA index |
+| **Manufacturing (DFM)** | Process for the real volume, cost drivers, moulding and printing rules, material screening |
+| **Needs & specs** | Horizons, need statements, needs–metrics matrix, ideal and marginal targets |
+| **Concepts** | Classification tree, combination table, Pugh screening, weighted scoring, concept testing |
+| **Prototyping** | Physical/analytical × focused/comprehensive, test planning |
+| *Biomimicry* (optional) | Nature's strategies, not its looks |
+| *Environment* (optional) | Separable materials, disassembly, life extension |
+| *IP* (optional) | Patents, registered designs, freedom to operate |
+
+The full list is in the **[techniques catalogue →](TECHNIQUES.md)**.
 
 ## Toolkit at a glance
 
@@ -91,7 +97,7 @@ Then ask, for example: *"Run ÆRGO+ on this robot arm: here's the BOM and a rend
 <table>
 <tr>
 <td width="60%"><img src="examples/robot-arm-links/renders/assembly_hero.png" alt="ÆRGO+ arm links" /><br/><sub>One parametric link family: snap-in servo housing, push-on clevis, bone-like tapered truss</sub></td>
-<td width="40%"><img src="docs/images/scorecard-radar.png" alt="Scorecard radar" /><br/><sub>ÆRGO+ scorecard: 2.3 → 4.0 / 5</sub></td>
+<td width="40%"><img src="docs/images/scorecard-radar.png" alt="Scorecard radar" /><br/><sub>Scorecard for a full redesign, where every lens applied: 2.3 → 4.0 / 5</sub></td>
 </tr>
 </table>
 
