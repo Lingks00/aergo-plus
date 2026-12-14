@@ -1,0 +1,55 @@
+# Aesthetics and emotional design reference
+
+## Why aesthetics matters
+Products that match on function, durability and cost still sell differently, because people choose the more appealing one. Appearance sits alongside performance, durability, service, cost, comfort and robustness as a purchase factor.
+
+## Guidelines
+- Appearance should **contribute to** performance (e.g. an aerodynamic shell cuts drag).
+- Appearance should **express** the function and the quality (a fast shape reads as fast).
+- Don't add appearance cost unless appearance is the main requirement (no gold hammer handles).
+- Suit the environment of use.
+- Achieve appearance through effective, economical use of material.
+- Aesthetics is multi-sensory: look, feel, sound, smell and taste all carry emotion.
+
+## Elements (the building blocks)
+| Element | What to decide |
+|---|---|
+| **Line** | Direction, emphasis, attention. Lines also form where surfaces, textures or colours meet, so design the parting lines and seams. |
+| **Shape** (2D) | Geometric or organic |
+| **Form** (3D) | Closely tied to human factors: grip, reach, stability |
+| **Colour** | Mood, customisation, cultural meaning (orange for warning, red for stop, white for purity) |
+| **Value** | Light and dark. Hides or highlights features and changes apparent size |
+| **Space** | Gaps and negative space create depth and lightness |
+| **Texture** | Perceived feel: soft, rough, bumpy. Also grip and fingerprint-hiding |
+| **Composition** | How the elements are combined |
+
+## Principles (how to combine elements)
+- **Unity**: repeat a family of radii, angles, materials or colours.
+- **Variety**: controlled difference for energy.
+- **Balance**: symmetric, asymmetric or radial.
+- **Contrast**: matte and gloss, angular and round, bright and dull.
+- **Emphasis**: make the key feature (the interface, the "hero" joint) obvious.
+- **Proportion**: deliberate size ratios; consider ratios such as 1:1.618 for related parts.
+- **Rhythm**: repeating features such as ribs, holes and joints.
+- **Movement**: lines that lead the eye along the load path or the direction of motion.
+
+## Tactile aesthetics
+Texture, shape, weight, comfort, temperature, vibration and edge sharpness. These overlap with ergonomics.
+
+## Emotional design (Norman)
+- **Visceral**: an instant, pre-rational reaction to appearance ("I want it" before "what does it do?").
+- **Behavioural**: pleasure and effectiveness in use: function, performance, usability, feedback.
+- **Reflective**: self-image, meaning and story; what the product says about its owner.
+
+The three levels are interwoven, and a good product works at all of them. Attractive things are perceived to work better: positive affect makes people more tolerant and creative, while confusion and loss of control lead to frustration.
+
+**Desire**: of consequence (it helps me reach a goal), of presence (it's appealing), of identity (it's legitimate for who I am).
+
+**Attachment and personalisation** (engraving, colour options, modular add-ons) make people keep products longer, which also helps sustainability.
+
+**Measuring emotion**: self-report tools such as PrEmo (14 emotions, half pleasant, half unpleasant, shown as animations) work across cultures.
+
+## Cultural design
+Draw on a culture's visual and symbolic features, either directly on the surface or indirectly as inspiration. Workflow: inspiration → analysis → redesign → measure emotional response → refine.
+
+*Sources: Norman, Emotional Design (2004); Desmet, Designing Emotions; Ulrich & Eppinger, ch. on industrial design.*
