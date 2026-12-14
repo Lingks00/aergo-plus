@@ -33,5 +33,11 @@ Don't mix them in ways that can't be separated.
 - Avoid toxic materials and processes that release toxins.
 - Capture and reuse process scrap.
 
+## Case patterns
+- **Take-back and recycled content**: e.g. outdoor apparel made from recycled polyester with a take-back scheme.
+- **Grow with the user**: a child's chair that adjusts from toddler to adult, multiplying its useful life.
+- **Closed loop for one material**: e.g. boots remade from recycled boot material.
+- **Assess, don't guess**: run LCA software (SimaPro, GaBi, openLCA) and compare design options as impact bar charts across categories.
+
 ## Benchmarks
 A good office task chair: roughly 40 % aluminium, 40 % polypropylene, under 20 % steel; over 40 % recycled content; over 85 % easily separable; lighter than its competitors; returnable packaging.

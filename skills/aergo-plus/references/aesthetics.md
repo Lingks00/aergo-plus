@@ -33,6 +33,18 @@ Products that match on function, durability and cost still sell differently, bec
 - **Rhythm**: repeating features such as ribs, holes and joints.
 - **Movement**: lines that lead the eye along the load path or the direction of motion.
 
+## Form vocabulary and visual techniques (from the slide examples)
+- **Form transitions**: five ways two volumes can meet: **step**, **taper**, **shear**, **streamline** and **sculpture**. Choose one dominant transition per product, which gives unity.
+- **Proportion systems**: the golden ratio (1 : 1.618) used as overlay rectangles and spirals on faces, screens and the iPod layout; and **rhythm by repetition**, e.g. equal wheel and arch circles along a car's side.
+- **Balance** (a seesaw of visual weight), **contrast** (light/dark, angular/round), and **emphasis** where it matters most, e.g. a red emergency-stop mushroom on a neutral panel.
+- **Product character and semantics**: the same function (a toaster, a chair, a phone) reads as budget, playful, premium or retro purely through form, colour and finish. Decide the character before you shape anything.
+- **Heritage and brand DNA**: evolve a recognisable silhouette across generations (the Beetle → New Beetle → Beetle). Liveries and colour carry the brand.
+- **Colour–emotion mapping**: match the colours to the intended mood and audience (calm, excitement, aggression; different appeal to different user groups). Colour is cheap to change and powerful.
+- **Negative space and pattern**: perforations, lattices and gaps add lightness and depth (e.g. pierced lamp shades).
+- **Organic vs geometric**: organic flowing forms (sculpted chairs, kettles) signal softness and craft; geometric forms signal precision.
+- **Design hierarchy of needs**: functional → reliable → usable → proficient → creative. Pleasure sits on top, and only works once the lower levels are met.
+- **Personalisation**: engraving, initials and colour choice build attachment and longer ownership.
+
 ## Tactile aesthetics
 Texture, shape, weight, comfort, temperature, vibration and edge sharpness. These overlap with ergonomics.
 

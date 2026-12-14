@@ -44,7 +44,9 @@ skills/aergo-plus/
     biomimicry.md               two approaches, nature's principles, mechanical strategy library
     dfe.md                      life cycle, Cradle to Cradle, DFE guidelines
     materials-processes.md      material screening, process by volume, moulding, fastening hierarchy
-    concept-selection.md        5-step generation, Pugh and weighted matrices, concept testing, prototypes
+    concept-selection.md        5-step generation, classification tree and combination table, Pugh and weighted matrices, concept testing and sales forecast, prototyping
+    planning-and-needs.md       stage-gate and spiral, Horizons, opportunity tournament, RWW, customer needs (6 steps), needs–metrics matrix, specs
+    ip.md                       patents, registered designs, copyright, trademarks, trade secrets for designers
   templates/
     design-review.md            fill-in review document
     scorecard.md                weighted ÆRGO+ scorecard

@@ -47,6 +47,19 @@ Inserted from the top · self-aligning · no orientation needed · one hand · n
 - **DFM** lowers *part production* cost by simplifying processes, with common datums and primary axes.
 - Balance the two. A merged part that needs a slide-core mould may cost more than the screw it removed.
 
+## Visual DFA and DFM rules (from worked examples)
+- **Combine parts using a spring feature**: moulding a flexing arm into a lever removes a separate coil spring (a compliant mechanism).
+- **Merge whole assemblies**: a bracket made of 24 parts (8 different), with several processes and assembly steps, becomes **2 parts made by 2 processes in one assembly step** once bends, tabs and snap features are designed into a single part.
+- **Assembly guides**: a locating step, pin or chamfer removes position error between mating parts.
+- **Symmetry**: make parts symmetric, such as an evenly spaced hole pattern, so they can't be fitted the wrong way round. If they can't be symmetric, make them *obviously* asymmetric.
+- **Stack top-down**: build along one axis, as in a fan or motor assembly dropped into its housing.
+- **Match internal corner radii to the cutting tool**: a sharp internal corner needs EDM, while a corner equal to the tool radius is machined in one pass.
+- **Sheet metal**: avoid complex multi-bend parts that waste material; split them into simpler parts and join them.
+- **Handling and insertion times** (Boothroyd–Dewhurst tables): a screw takes several times longer to handle and insert than a snap-fit; a coil spring is slower to handle than a pin because it tangles and needs orienting.
+- **Complexity scorecard**: count new parts, new vendors, custom parts, new "major tools" and new production processes for each revision, to make the hidden support cost visible.
+- **Manufacturing cost tree**: components (standard; custom = raw material + processing + tooling) + assembly (labour; equipment and tooling) + overhead (support; indirect allocation).
+- **DFX family**: design for manufacture, assembly, cost, quality, reliability, testing, maintenance, supply chain and sustainability.
+
 ## Quick DFA index (manual)
 DFA efficiency ≈ (3 s × theoretical minimum parts) ÷ estimated total assembly time.
 

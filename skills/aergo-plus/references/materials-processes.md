@@ -9,6 +9,33 @@ Material families: metals · ceramics · glasses · polymers (thermoplastics, th
 
 Thermoplastics re-melt and are recyclable, e.g. PE, PP, PA (nylon), PC, ABS, PEEK. Thermosets cure permanently, e.g. epoxy, phenolic, polyurethane. Polymers are light, insulating and easy to shape, but weaker, more temperature-sensitive and prone to creep under sustained load.
 
+## Process families
+- **Casting**: sand, die, centrifugal, permanent mould.
+- **Moulding**: injection, blow, rotational, transfer, compression, extrusion, thermoforming.
+- **Forming**: rolling, forging, extrusion, drawing (bulk); bending, deep drawing, shearing and stamping (sheet).
+- **Machining**: turning, milling, drilling.
+- **Joining**: welding, soldering, adhesives, fasteners.
+- **Coating**: powder coat, electroplating, sputtering.
+
+**Hot vs cold working**
+- *Cold* (below recrystallisation): good finish and accuracy, strain-hardens the part, needs high forces.
+- *Hot*: low force and big shape change, improves toughness, but gives a poorer finish and costs more to handle.
+
+## Moulding variants
+- **Injection moulding**: screw zones are feed → transition → metering. The screw's length-to-diameter ratio is typically about 20:1. Back pressure, injection speed and screw RPM affect melt quality.
+  - Defects and causes:
+    - **flow lines**: small runners, a poor gate, a cold mould;
+    - **warp or shrinkage**: wrong speeds or pressures, a hot mould on thick walls;
+    - **flash**: poor parting-line seal, high injection pressure, low clamp force;
+    - **short shot**: low pressure, speed or melt temperature;
+    - **sink marks**: thick sections.
+- **Blow moulding**: a parison or preform is inflated. Types are extrusion, injection and injection-stretch. It's for hollow, thin parts such as bottles and tanks, with cheaper tooling but trimming required.
+- **Rotational moulding**: powder in a biaxially rotating heated mould. It's for large hollow parts (tanks, kayaks, cones), with cheap tooling, low stress and little waste, but cycles of about an hour.
+- **Transfer moulding**: a preheated charge is plunged from a pot through a sprue. Good for thermosets and encapsulation.
+
+## Material testing in service
+Test parts under real service conditions: fluids, water and salt, temperature extremes (e.g. −40 °C to +150 °C), thermal cycling, impact, and static and dynamic loads.
+
 ## Process by volume
 | Volume | Good fits | Design rules |
 |---|---|---|

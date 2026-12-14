@@ -18,11 +18,14 @@ Ask only for what is missing; infer the rest and state your assumptions.
 - **Production intent**: one-off / prototype / batch / mass production; available processes (FDM or SLA printing, laser cutting, CNC, injection moulding, sheet metal…).
 - **Hard constraints**: size, mass, load, motors or electronics that must fit, budget, standards.
 
-## 1. Frame the problem — needs → metrics
+## 1. Frame the problem — opportunity, needs → metrics
 
-1. Write the mission statement (product, users, key goal, constraints).
-2. List customer needs in the user's language, then translate each into a **specification = metric + unit + target value** (e.g. "easy to assemble" → "assembly time < 5 min, 0 tools"). Use `templates/design-review.md`.
-3. Decompose the function: by **flow** (energy, material, signal) or by **sequence of user actions**. Name the sub-functions — every part must serve at least one.
+1. Place the work on the **Horizons map** (H1 improve · H2 adjacent · H3 new category) and run a quick **Real–Win–Worth-it** check if it is a new product.
+2. Write the mission statement (product, users, key goal, constraints, stakeholders).
+3. Gather needs: observe the product **in use**, interview end users and **lead users**, and keep a **bug list**. Write need statements by the five rules (what not how · specific · positive · product attribute · no must/should), group them into a hierarchy, rate importance and flag **latent** needs.
+4. Build a **needs–metrics matrix**; benchmark competitors on each metric; set **ideal and marginally acceptable** values (at least / at most / between / exactly / set). Use `templates/design-review.md`.
+5. Decompose the problem: **physical** (assembly → parts), **functional** (energy, material, signal flows), by **user-action sequence**, or by **key needs**. Every part must serve at least one sub-function.
+Detail: `references/planning-and-needs.md`.
 
 ## 2. Part-count audit (DFA)
 
@@ -34,7 +37,7 @@ For each part in the BOM ask the three **minimum-part questions**. A part must s
 
 Every "no / no / no" part is a candidate to **merge**. Fasteners are almost always candidates — replace with snap-fits, press-fits, twist-locks or captive features.
 
-Then check each remaining part against the **ideal assembly**: inserted from the top · self-aligning · no reorientation · one hand · no tools · one straight motion · secured on insertion. Score with the DFA rules in `references/dfma.md` and report the part count before → after.
+Then check each remaining part against the **ideal assembly**: inserted from the top · self-aligning · no reorientation · one hand · no tools · one straight motion · secured on insertion. Also apply the visual DFA rules: **spring features instead of springs**, **assembly guides**, **symmetric (or obviously asymmetric) parts**, **top-down stacking**. Score with the DFA rules and the **DFA index** in `references/dfma.md`, report part count before → after, and tally a **complexity scorecard** (new parts, vendors, tools, processes).
 
 ## 3. Manufacturability (DFM)
 
@@ -42,11 +45,11 @@ Pick the process for the expected volume (see `references/materials-processes.md
 
 ## 4. Form and aesthetics
 
-Make the **appearance follow and express the function**, at no extra cost unless appearance is the point. Use the *elements* (line, shape, form, colour, value, space, texture) composed with the *principles* (unity, variety, balance, contrast, emphasis, proportion, rhythm, movement). Define a **visual language** in 3–5 rules (e.g. "one fillet radius family", "continuous tapering spine", "functional colour only"). Detail: `references/aesthetics.md`.
+First decide the **product character** (budget · playful · premium · professional · retro/heritage) and the **colour–emotion** intent. Make the **appearance follow and express the function**, at no extra cost unless appearance is the point. Pick one dominant **form transition** (step · taper · shear · streamline · sculpture), a **proportion system** (e.g. 1 : 1.618), and use the *elements* (line, shape, form, colour, value, space, texture) composed with the *principles* (unity, variety, balance, contrast, emphasis, proportion, rhythm, movement). Define a **visual language** in 3–5 rules (e.g. "one fillet radius family", "continuous tapering spine", "functional colour only"). Detail: `references/aesthetics.md`.
 
 ## 5. Emotion — visceral, behavioural, reflective
 
-Judge the design at Norman's three levels and give one improvement per level:
+Check the **design hierarchy of needs** first (functional → reliable → usable → proficient → creative), then judge the design at Norman's three levels and give one improvement per level:
 
 - **Visceral** — first impression before any reasoning: silhouette, proportion, colour, finish.
 - **Behavioural** — how it feels to use: clarity, feedback, effort, reliability.
@@ -66,7 +69,7 @@ Fewer materials, mono-material where possible, no incompatible bonded materials,
 
 ## 9. Concepts and selection
 
-Generate several concepts (search externally for precedents; explore internally; combine fragments with a concept-combination table). Screen them with a **Pugh matrix** against a reference (+ / 0 / −), then **score the survivors with weighted criteria** (1–5). Combine strong features of runners-up into the winner. Detail: `references/concept-selection.md`.
+Generate many concepts: search **externally** (lead users, experts, **patents**, literature, **benchmarking and teardown**) and **internally** (suspend judgement, quantity, welcome wild ideas, sketch and build). Organise them with a **concept classification tree** and a **concept combination table**. Screen with a **Pugh matrix** against a reference (+ / 0 / −), **combine and improve**, then **score survivors with weighted criteria** and check sensitivity to the weights. If market response matters, **test the concept** (storyboard, render or appearance model; 5-point purchase intent; forecast Q = N × A × P). Detail: `references/concept-selection.md`; IP check: `references/ip.md`.
 
 ## 10. Output
 
@@ -75,7 +78,8 @@ Deliver, in this order:
 1. **ÆRGO+ scorecard** (`templates/scorecard.md`) — each pillar scored 1–5 with one-line evidence, for the current design and the proposed one.
 2. **Top changes**, ranked by impact ÷ effort, each tied to the principle it applies.
 3. **Redesign brief** — part list before → after, process and material per part, visual-language rules, key dimensions or interfaces, assembly sequence.
-4. **Next prototype** — what to build or simulate first (focused vs. comprehensive, physical vs. analytical) and what question it answers.
+4. **Next prototype** — place it on the prototype map (physical/analytical × focused/comprehensive), state its purpose (learning · communication · integration · milestone), level of approximation, test plan and dates; avoid the "hardware swamp".
+5. **IP note** — anything to search (freedom to operate) or protect (patent, registered design) before showing it publicly.
 
 If CAD is in scope, model parametrically (variables for every key dimension) so the design can be tuned after the first print.
 
